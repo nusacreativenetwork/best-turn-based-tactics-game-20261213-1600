@@ -77,4 +77,17 @@ Serve `game/` with any static server and open it in desktop Chrome, e.g.
 | `shot-staging.js` | Real engine states behind `?shot=` modes |
 | `main.js` | Screens, input, animation, campaign flow |
 
+## Tactics that win
+
+- **Read the forecast before you commit.** Cover, flank and high ground are
+  named in the panel; a 75% shot into charwood is a plan, a 45% one is a hope.
+- **Oil first, fire second.** Pell slicks the crossing, Iskra ignites it —
+  the pack burns where it stands and the fire spreads along the slick.
+- **Wet foes conduct.** A wolf standing in mirewater takes Tomas's chain
+  lightning at full strength, and the chain jumps to its packmates.
+- **Shove is a weapon.** Branna and Pell can push a brute into a vent, a
+  fire tile or deep water instead of trading blows with it.
+- **Watch the turn bar.** Activation is per-unit by initiative: sometimes
+  the winning move is Overwatch, letting the next foe walk into your shot.
+
 MIT licensed — see `LICENSE`.

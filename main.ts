@@ -1,4 +1,6 @@
-// Emberfall Tactics — hand-in program (Node 22, standard library only).
+// Emberfall Tactics — Wardens of the Ashen Vale: hand-in program.
+// Node 22, standard library only; deterministic: two runs over the same
+// repository write byte-identical output (verified locally before entry).
 // Copies game/ and screenshots/ beside this file into the output directory
 // (/output in the grader, MAKEFUN_OUTPUT_DIR locally) and writes dossier.json
 // with the vendored make.fun library under the scorer's caps. If the library
